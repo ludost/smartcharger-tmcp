@@ -1,0 +1,23 @@
+{
+  "name": "smartcharger-tmcp",
+  "version": "1.0.0",
+  "description": "TMCP-based control scripts for my Zaptec EV charger.",
+  "homepage": "https://github.com/ludost/smartcharger-tmcp#readme",
+  "bugs": {
+    "url": "https://github.com/ludost/smartcharger-tmcp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ludost/smartcharger-tmcp.git"
+  },
+  "license": "MIT",
+  "author": "Ludo Stellingwerff",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "tmcp": "github:ludost/tmcp"
+  }
+}

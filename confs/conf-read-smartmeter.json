@@ -1,0 +1,42 @@
+{
+  "dsmrSource": {
+    "device": "/dev/ttyUSB0",
+    "baudRate": 115200,
+    "parity": "none",
+    "dataBits": 8,
+    "stopBits": 1,
+    "lineDelimiter": "\n",
+    "sendRequestOnConnect": false,
+    "requestString": "/?!\r\n",
+    "controlLines": { "dtr": true, "rts": true },
+    "crcCheck": false,
+    "emitRawTelegram": false,
+    "emitObisMap": false,
+    "minEmitIntervalMs": 0,
+    "extract": {
+       "grid_import_w": { "obis": "1-0:1.7.0", "group": 0, "as": "number", "targetUnit": "W" },
+       "grid_export_w": { "obis": "1-0:2.7.0", "group": 0, "as": "number", "targetUnit": "W" },
+       "phase1_import_w": { "obis": "1-0:21.7.0", "group": 0, "as": "number", "targetUnit": "W" },
+       "phase1_export_w": { "obis": "1-0:22.7.0", "group": 0, "as": "number", "targetUnit": "W" },
+       "phase2_import_w": { "obis": "1-0:41.7.0", "group": 0, "as": "number", "targetUnit": "W" },
+       "phase2_export_w": { "obis": "1-0:42.7.0", "group": 0, "as": "number", "targetUnit": "W" },
+       "phase3_import_w": { "obis": "1-0:61.7.0", "group": 0, "as": "number", "targetUnit": "W" },
+       "phase3_export_w": { "obis": "1-0:62.7.0", "group": 0, "as": "number", "targetUnit": "W" },
+       "phase1_i": { "obis": "1-0:31.7.0", "group": 0, "as": "number", "targetUnit": "A" },
+       "phase1_v": { "obis": "1-0:32.7.0", "group": 0, "as": "number", "targetUnit": "V" },
+       "phase2_i": { "obis": "1-0:51.7.0", "group": 0, "as": "number", "targetUnit": "A" },
+       "phase2_v": { "obis": "1-0:52.7.0", "group": 0, "as": "number", "targetUnit": "V" },
+       "phase3_i": { "obis": "1-0:71.7.0", "group": 0, "as": "number", "targetUnit": "A" },
+       "phase3_v": { "obis": "1-0:72.7.0", "group": 0, "as": "number", "targetUnit": "V" },
+       "tariff":   { "obis": "0-0:96.14.0", "group": 0, "as": "number" },
+       "import_tariff1": { "obis": "1-0:1.8.1", "group": 0, "as": "number", "targetUnit": "kWh" },
+       "import_tariff2": { "obis": "1-0:1.8.2", "group": 0, "as": "number", "targetUnit": "kWh" },
+       "export_tariff1": { "obis": "1-0:2.8.1", "group": 0, "as": "number", "targetUnit": "kWh" },
+       "export_tariff2": { "obis": "1-0:2.8.2", "group": 0, "as": "number", "targetUnit": "kWh" },
+       "gas_timestamp":  { "obis": "0-1:24.2.1", "group": 0, "as": "timestamp" },
+       "gas_amount":     { "obis": "0-1:24.2.1", "group": 1, "as": "number", "targetUnit": "m3" },
+       "meter_timestamp": { "obis": "0-0:1.0.0", "group": 0, "as": "timestamp" }
+    },
+    "emitDerived": { "grid_net_w": true }
+  }
+}

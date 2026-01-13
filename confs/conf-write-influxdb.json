@@ -1,0 +1,17 @@
+{
+  "influxdbSink": {
+    "url": "http://localhost:8086",
+    "token": "1tR6VBMJmtWmSwfV0g2dSIRcETvLn5kxCvONo9arorJYlz3HOOEzJXoq1rS6hTu1VCIg6FXCcx3rttFs4Czngg==",
+    "org": "Private Smart Charger setup",
+    "bucket": "tmcp",
+
+    "measurement": "energy_usage",
+
+    "tagFields": [],
+
+    "buffer": {
+      "maxPoints": 1000,
+      "flushIntervalMs": 1000
+    }
+  }
+}

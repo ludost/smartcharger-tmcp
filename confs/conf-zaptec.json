@@ -1,0 +1,39 @@
+{
+  "zaptec": {
+    "api": {
+      "baseUrl": "https://api.zaptec.com/api",
+      "oauthUrl": "https://api.zaptec.com/oauth",
+
+      "username": { "$env": "ZAPTEC_USERNAME"},
+      "password": { "$env": "ZAPTEC_PASSWORD"},
+
+      "chargerId": { "$env": "ZAPTEC_CHARGERID"},
+      "installationId": { "$env": "ZAPTEC_INSTALLATIONID"}
+    },
+
+    "read": {
+      "intervalMs": 15000,
+
+      "mapping": {
+        "operation_mode": 710,
+        "phases_active": 519,
+        "power_l1": 507,
+        "power_l2": 508,
+        "power_l3": 509,
+        "charger_max_current": 510,
+        "warning_flags": 804
+      }
+    },
+
+    "write": {
+      "minIntervalMs": 15000,
+      "maxIntervalMs": 45000,
+
+      "changeDetection": true,
+      "mapping": {
+        "available_current": "AvailableCurrent",
+        "3ph_switch_current": "ThreeToOnePhaseSwitchCurrent"
+      }
+    }
+  }
+}
